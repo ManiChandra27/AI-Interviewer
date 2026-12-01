@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body{
+  background:#050816;
+  color:white;
+  font-family:Inter,system-ui,sans-serif;
+  overflow-x:hidden;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+.gradient-bg{
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  background:
+  radial-gradient(circle at 20% 20%,#6d28d9 0%,transparent 35%),
+  radial-gradient(circle at 80% 20%,#2563eb 0%,transparent 30%),
+  radial-gradient(circle at 50% 80%,#06b6d4 0%,transparent 35%),
+  #050816;
+}
+
+.glass{
+  background:rgba(255,255,255,.08);
+  backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,.15);
+  box-shadow:0 0 40px rgba(0,0,0,.25);
+}
+
+.glow{
+  box-shadow:
+  0 0 30px rgba(59,130,246,.45),
+  0 0 70px rgba(168,85,247,.25);
+}
